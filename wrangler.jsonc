@@ -1,0 +1,6 @@
+// Cloudflare Workers static site for Jon Peates Services (no build step).
+{
+  "name": "jon-peates-services",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" }
+}
